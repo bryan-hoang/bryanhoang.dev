@@ -10,15 +10,15 @@
 		"preview": "astro preview"
 	},
 	"dependencies": {
-		"astro": "7.4.7"
+		"astro": "7.5.2"
 	},
 	"devDependencies": {
-		"@astrojs/ts-plugin": "1.10.12",
+		"@astrojs/ts-plugin": "1.11.1",
 		"husky": "9.1.7",
 		"vite-plus": "catalog:"
 	},
 	"engines": {
 		"node": "26.x"
 	},
-	"packageManager": "pnpm@12.10.1"
+	"packageManager": "pnpm@12.30.1"
 }
